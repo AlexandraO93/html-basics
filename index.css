@@ -1,0 +1,33 @@
+/* RESET old school */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+
+h1 { /*Ingen .,# innebär samtliga h1 oavsett class */
+    color: red;
+}
+
+#testp { /*För att <p> har id, så # för id*/
+    background-color: aqua;
+    font-weight: bold;
+}
+
+.btn { /*För att btn är en class, så . för class*/
+    background-color: blue;
+}
+
+.btn1 {
+    background-color: blueviolet;
+}
+
+.btn2 {
+    background-color: cadetblue;
+}
+
+.btn3 {
+    background-color: coral;
+}

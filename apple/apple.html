@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="apple.css">
+</head>
+<body>
+
+    
+    <nav class="navigation">
+        <div class="left-nav">
+            <img class="logo" src="apple logo.png" alt="apple logo">
+        </div>
+        
+        <div class="nav-links">
+            <a class="link" href="butik">Butik</a>
+            <a class="link" href="mac">Mac</a>
+            <a class="link" href="ipad">iPad</a>
+            <a class="link" href="iphone">iPhone</a>
+            <a class="link" href="watch">Watch</a>
+            <a class="link" href="airpods">AirPods</a>
+            <a class="link" href="tvochhem">Tv och Hem</a>
+            <a class="link" href="underhållning">Underhållning</a>
+            <a class="link" href="tillbehör">Tillbehör</a>
+            <a class="link" href="support">Support</a>
+        </div>
+
+        <div class="right-nav">
+            <img class="search" src="search.png" alt="search">
+            <button class="hamburger" id="hamburger">=</button>
+        </div>
+    
+    </nav>
+    
+    <div class="hero">
+    <header>
+        <h1 class="iphone">iPhone</h1>
+    </header>
+
+    <div class="intro">
+        <p>Säg hej till den senaste generationen iPhone-modeller</p>
+    </div>
+
+    <div class="buttons">
+        <button class="btn1">Läs mer</button>
+        <button class="btn2">Handla iPhone</button>
+    </div>
+    
+        <img class="picture" src="iphone2.png" alt="iphone bilder" >
+    </div>
+
+    <script>
+        const hamburger = document.getElementById('hamburger');
+        const navLinks = document.querySelector('.nav-links');
+
+        hamburger.addEventListener('click', () => {
+            navLinks.classList.toggle('show');
+        });
+    </script>
+
+
+</body>
+</html>

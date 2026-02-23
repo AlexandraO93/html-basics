@@ -1,0 +1,208 @@
+/* RESET old school */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0; /* påverkar utanpå rutan*/
+    padding: 20px; /*påverkar inuti rutan*/
+}
+
+.title {
+    color: firebrick;
+    font-size: 50px;
+    background-color: darksalmon;
+    visibility: hidden;
+}
+
+.intro {
+    padding: 12px;
+    color: darkred;
+    font-weight: 400;
+    border-radius: 20px;
+    line-height: 1.3;
+    visibility: hidden;
+}
+
+.box {
+    background: indianred;
+    width: 200px;
+    padding: 20px;
+    visibility: hidden;
+}
+
+.box1 {
+    background: palevioletred;
+    height: 20px;
+    width: 30px;
+    display: inline-block;
+}
+
+.container {
+    visibility: hidden;
+    background-color: rgb(38, 250, 169);
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+@media (min-width: 768) {
+    .container{
+    visibility: visible;
+    }
+}
+
+@media (orientation: landscape) {
+    body {
+        background-color: beige;
+    }
+}
+
+.containerflex {
+    visibility: hidden;
+    background-color: aqua;
+    display: flex;
+    gap: 20px;
+}
+
+span {
+    background: palevioletred;
+    width: 200px; /* width och height ignoreras när det är en inline */
+    height: 200px;
+    display: inline;
+    visibility: hidden;
+}
+
+li:first-child{
+    font-weight: bold;
+}
+
+li:last-child{
+    background-color: coral;
+    
+}
+
+li:nth-child(3){
+    color: red;
+}
+
+li:nth-child(even){
+    color: blue;
+}
+
+.link {
+    visibility: hidden;
+    color: black;
+    background-color: rgb(129, 0, 0);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+}
+
+.link:hover {
+    color: darkorange;
+}
+
+.link:link{
+    background-color: rgb(172, 0, 34);
+}
+
+.link:visited{
+    background-color: rgb(74, 0, 0);
+}
+
+.link:active{
+    transform: translateY(2px);
+}
+
+.btn {
+    padding: 12px 24px;
+    background-color: greenyellow;
+    color: black;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.btn:hover {
+    background-color: darkolivegreen;
+    box-shadow: 0 8px 30px rgba(0, 0, 0, 2);
+}
+
+.btn:active {
+    transform: scale(0.97);
+}
+
+.btn:focus {
+    outline: 3px solid orange;
+}
+
+.btn:focus-visible {
+    outline: 3px solid blue;
+}
+
+.btn:disabled {
+    opacity: 0.5;
+    cursor:not-allowed;
+}
+
+@media (hover:hover) {
+    .btn {
+        background-color: darkolivegreen;
+    }
+}
+
+@media (prefers-color-scheme: dark) {
+    p {
+        color: aliceblue;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+
+}
+
+@media (min-width: 768px) and (orientation: landscape) {
+    body {
+        background-color: black;
+    }
+}
+
+
+
+/* Block element
+div, p, h1
+*/
+
+/* Inline element
+span, 
+*/
+
+/*
+Element selektor LÄGST PRIO
+
+p och h1 - lägst prio av alla
+
+.klass - snäppet högre än p/h1
+
+#id - starkare än vad klasser är
+
+Högst prio av alla
+inline css ex: <p style="color: red;">Hej</p>
+
+så typ...
+inline css 1000 prio
+id         100  prio
+klass      10   prio
+element    1    prio
+
+men också viktigt att tänka på 
+att den som är längst ner är den
+som det slutar på så att säga. 
+Den blir alltså också sen den viktigaste
+om samma id finns fler gånger tex*/
