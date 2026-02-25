@@ -1,4 +1,74 @@
 
+//async function
+/*
+async function test() {
+    return "Hej"
+}
+//returnerar i princip Promise ("Hej")
+
+await async function test() {
+    return "Hej"
+}
+//pausar funktionen till Promise är klar att returnera värdet
+*/
+
+
+//callback
+/*
+console.log("Start")
+
+setTimeout(function() {
+    console.log("Hej");
+}, 1000);
+
+console.log("Slut");
+
+
+//Callback hell
+/*
+doSomething(funtion(result1) {
+    doSomethingElse(result1), function(result2) {
+        doThingTHing(result2), function(result3) {
+            console.log(result3)
+        }
+    }
+})
+*/
+
+//promise
+/*
+const myPromise = new Promise(function(resolve, reject) {
+    let success = true;
+
+    if(success) {
+        resolve("Allt gick bra");
+    } else {
+        reject("Något gick fel")
+    }
+})
+
+myPromise
+    .then(function(result) {
+        console.log(result)
+    })
+    .catch(function(error) {
+        console.log(error)
+    })
+
+fetchData()   //Mer modernt sätt att skriva det på
+    .then(result => console.log(result))
+    .then(result1 => console.log(result1))
+    .then(result2 => console.log(result2))
+    .catch(error => console.log(error))
+
+*/
+
+
+
+//arrow funktion - kortare funktioner, renare kod
+/*
+function add(a,b) {
+}
 
 
 
